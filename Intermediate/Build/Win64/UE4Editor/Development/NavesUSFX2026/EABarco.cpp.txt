@@ -1,0 +1,7 @@
+C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EABarco.h
+C:\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAcuatico.h
+C:\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Enemigo.h
+C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Enemigo.generated.h
+C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAcuatico.generated.h
+C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EABarco.generated.h

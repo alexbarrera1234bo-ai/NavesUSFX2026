@@ -1,0 +1,13 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-NavesUSFX2026-0208.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\NavesUSFX2026Editor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\MyClass.cpp.obj"
+"C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\NavesUSFX2026.cpp.obj"
+"C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Default.rc2.res"
+/OUT:"C:\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\UE4Editor-NavesUSFX2026-0208.lib"
